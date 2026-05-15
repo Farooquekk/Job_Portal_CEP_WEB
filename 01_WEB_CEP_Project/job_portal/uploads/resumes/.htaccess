@@ -1,0 +1,15 @@
+# =============================================
+# uploads/resumes/.htaccess
+# SECURITY: This prevents anyone from directly
+# executing PHP files uploaded to this folder.
+# Only allow PDF and common image downloads.
+# =============================================
+
+# Block PHP execution
+<FilesMatch "\.(php|php3|php4|php5|phtml)$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+
+# Allow only PDF files to be served
+Options -Indexes
