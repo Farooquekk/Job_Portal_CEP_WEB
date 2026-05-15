@@ -11,7 +11,7 @@ A full-stack web application connecting students, graduates, professionals, and 
 ## 🎥 Watch Full Project Demo
 
 
-<video src="assets/demo/Video_demo_Cep_WEB.mp4" controls width="100%"></video>
+[▶ Watch Demo Video](assets/demo/Video_demo_Cep_WEB.mp4)
 
 ---
 
