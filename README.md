@@ -6,15 +6,6 @@ A full-stack web application connecting students, graduates, professionals, and 
 
 ---
 
-# 📹 Project Demo
-
-## 🎥 Watch Full Project Demo
-
-
-[▶ Watch Demo Video](assets/demo/Video_demo_Cep_WEB.mp4)
-
----
-
 # 🏗️ Architecture Workflow Diagram
 
 
